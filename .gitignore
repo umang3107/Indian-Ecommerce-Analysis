@@ -1,0 +1,15 @@
+# Dataset files
+*.csv
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Environment
+.venv/
+venv/
+.env
