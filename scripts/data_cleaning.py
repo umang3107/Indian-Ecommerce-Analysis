@@ -1,1 +1,1 @@
-"""Reusable data cleaning functions."""
+"""Data cleaning functions."""

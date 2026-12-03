@@ -1,20 +1,10 @@
-# Dataset files
 *.csv
 *.zip
 data/*
 !data/.gitkeep
-
-# Reports submitted separately
 reports/*.pdf
-
-# Python cache
 __pycache__/
 *.pyc
-
-# Jupyter cache
 .ipynb_checkpoints/
-
-# Virtual environments
-.venv/
-venv/
 .env
+.venv/
