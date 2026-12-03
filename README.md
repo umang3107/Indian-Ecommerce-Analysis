@@ -6,7 +6,8 @@ C-DAC Kharghar, Navi Mumbai.
 
 ## Dataset
 - Original dataset: Approximately 2 million records
-- Sample analysed: 20,000 records
+- - Original records processed: 2,030,000
+- Cleaned records analysed: 2,000,000
 - Period: 2022-2024
 
 ## Technologies
@@ -23,10 +24,10 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, SciPy.
 - Outliers and Data Anomalies
 
 ## Key Findings
-- Return rate: 14.99%
+- Return rate: 15.03%
 - Top revenue region: MH
 - Highest return category: Electronics
-- Average delivery days: 8.97
+- Average delivery days: 9.00
 
 ## How to Run
 1. Install libraries using requirements.txt.
